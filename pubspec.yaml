@@ -46,6 +46,9 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
 
+  flutter_native_splash: ^2.4.0
+
+
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
@@ -56,6 +59,16 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/images/ic_launcher.png
+    - assets/images/kasur1.png
+    - assets/images/kasur2.png
+    - assets/images/kitchenset1.png
+    - assets/images/kitchenset2.png
+    - assets/images/profile.jpg
+    - assets/images/google.png
+
 
   # To add assets to your application, add an assets section, like this:
   # assets:
@@ -87,3 +100,14 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+flutter_native_splash:
+  # Ganti dengan kode warna hex yang kamu mau (contoh: putih)
+  color: "#FFFFFF"
+
+  # Path ke gambar logo/launchermu (sesuai yang ada di assets-mu)
+  image: assets/images/ic_launcher.png
+
+  # Pengaturan khusus untuk Android 12+ agar tampilan konsisten
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/ic_launcher.png
